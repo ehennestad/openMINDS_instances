@@ -1,0 +1,33 @@
+name: Correction
+description: Report an error in an existing instance, such as a wrong definition, synonym or identifier, or a duplicate.
+title: "Correction: "
+labels: ["request"]
+body:
+  - type: textarea
+    id: instance
+    attributes:
+      label: Affected instances
+      description: The "@id" or a link to the file of each affected instance, one per line.
+      placeholder: https://openminds.om-i.org/instances/technique/DABStaining
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Name the affected property, if you know it, and explain the error.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-fix
+    attributes:
+      label: Proposed fix
+      description: The corrected value, or the change you suggest.
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to publications, ontology entries or web pages that support the correction.

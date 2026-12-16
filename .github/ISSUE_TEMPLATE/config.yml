@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: openMINDS contribution guidelines
+    url: https://openminds.docs.om-i.org/en/latest/shared/contribution_guidelines.html
+    about: Read how to contribute to openMINDS.
+  - name: openMINDS community forum
+    url: https://neurostars.org/g/openMINDS
+    about: Ask general questions about openMINDS.

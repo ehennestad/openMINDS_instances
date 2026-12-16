@@ -1,0 +1,68 @@
+name: New content type
+description: Suggest a content type for a file format.
+title: "New content type: "
+labels: ["ContentType"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the [content types](https://openminds.docs.om-i.org/en/latest/instance_libraries/contentTypes.html) first: the format may already be registered under another name.
+
+        Only the first three fields are required. Leave the others empty if you are unsure. The [content type guidelines](https://openminds.docs.om-i.org/en/latest/shared/contribution_guidelines/instance_guidelines/content_types.html) explain each field in detail.
+
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The media type name, if the format has one (for example "application/json"). Otherwise, the common name of the format.
+      placeholder: NumPy array file
+    validations:
+      required: true
+
+  - type: textarea
+    id: specification
+    attributes:
+      label: Specification or description
+      description: A link to the official specification of the format. If there is no public specification, describe how the file is structured and what it contains.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What do you need the content type for? For example, name the dataset that contains such files or the software that reads and writes them.
+    validations:
+      required: true
+
+  - type: input
+    id: file-extensions
+    attributes:
+      label: File extensions
+      description: All file extensions used for the format, separated by commas.
+      placeholder: .npy
+
+  - type: input
+    id: format-version
+    attributes:
+      label: Format version
+      description: The version of the format, if the content type should apply to one version only.
+
+  - type: input
+    id: defining-source
+    attributes:
+      label: Defining source
+      description: A link to the entry for the media type in an authoritative resource, such as IANA or mimetype.io.
+      placeholder: https://www.iana.org/assignments/media-types/application/json
+
+  - type: input
+    id: based-on
+    attributes:
+      label: Based on
+      description: The content type that the format builds on. For example, a format that stores its data as JSON is based on "application/json".
+
+  - type: textarea
+    id: synonyms
+    attributes:
+      label: Synonyms
+      description: Other names and common abbreviations, one per line.

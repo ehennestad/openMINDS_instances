@@ -1,0 +1,62 @@
+name: New term
+description: Suggest a term for one of the terminologies, such as a technique, species or molecular entity.
+title: "New term: "
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the [terminologies](https://openminds.docs.om-i.org/en/latest/instance_libraries/terminologies.html) first: the term may already exist, possibly as a synonym of another term.
+
+        Only the first three fields are required. Leave the others empty if you are unsure. The [terminology guidelines](https://openminds.docs.om-i.org/en/latest/shared/contribution_guidelines/instance_guidelines/terminologies.html) explain each field in detail.
+
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Write the name in full. Add abbreviations under "Synonyms".
+      placeholder: electrogastrography
+    validations:
+      required: true
+
+  - type: input
+    id: terminology
+    attributes:
+      label: Terminology
+      description: The terminology the term belongs to. Write "unsure" if you do not know.
+      placeholder: technique
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What do you need the term for? For example, describe the dataset, model or software it would annotate.
+    validations:
+      required: true
+
+  - type: textarea
+    id: definition
+    attributes:
+      label: Definition
+      description: One sentence, ideally 20 words or fewer, that says what kind of thing it is and what sets it apart. Do not repeat the name.
+      placeholder: A non-invasive technique for recording gastric myoelectrical activity using cutaneous electrodes placed on the abdominal skin over the stomach.
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to the publications or web pages that the definition is based on, or that describe the term.
+
+  - type: textarea
+    id: synonyms
+    attributes:
+      label: Synonyms
+      description: Exact synonyms and common abbreviations, one per line.
+
+  - type: textarea
+    id: identifiers
+    attributes:
+      label: Ontology identifiers and cross-references
+      description: Links to matching entries in other resources, one per line. The guidelines list the preferred resources for each terminology, such as UBERON, ChEBI or InterLex.
